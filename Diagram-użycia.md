@@ -1,0 +1,1 @@
+![](https://github.com/pkycia71/teb/blob/master/DiagramUzycia.png)
